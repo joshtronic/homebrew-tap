@@ -1,9 +1,14 @@
 # joshtronic's Homebrew tap
 
 ```sh
+brew install joshtronic/tap/igor
 brew install --cask joshtronic/tap/hautekey
 brew install --cask joshtronic/tap/dinkycal
 ```
+
+| Formula | What it is |
+|---|---|
+| [igor](https://github.com/joshtronic/igor) | A lab assistant that builds, proves and reviews code changes with Claude. |
 
 | Cask | What it is |
 |---|---|
